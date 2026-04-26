@@ -15,4 +15,4 @@
 
 ##Technical OverviewLanguage: 
 - Python 3.xLibraries: random (for shuffling), os (for UI management).
-- Core Logic: Utilizes a shuffled list popping mechanism for O(1) draw efficiency and modular arithmetic for grid rendering.
+- Core Logic: Utilizes a shuffled list popping mechanism for "Constant Time" for draw efficiency and modular arithmetic for grid rendering.
